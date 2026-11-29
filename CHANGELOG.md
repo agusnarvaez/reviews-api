@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/agusnarvaez/reviews-api/compare/v1.1.0...v1.2.0) (2026-11-29)
+
+
+### Features
+
+* errores 5xx a GlitchTip (Fase 7 de bapps-console) ([#12](https://github.com/agusnarvaez/reviews-api/issues/12)) ([aafeaaf](https://github.com/agusnarvaez/reviews-api/commit/aafeaafbc7c052819cc5f120abc6536e0b34830d))
+
 ## [1.1.0](https://github.com/agusnarvaez/reviews-api/compare/v1.0.0...v1.1.0) (2026-11-29)
 
 
