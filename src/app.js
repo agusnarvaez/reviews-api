@@ -5,6 +5,7 @@ import cors from 'cors'
 import reviewsRoutes from './routes/reviews.routes.js'
 import { env, normalizeRequestOrigin } from './config/env.js'
 import { errorHandler, notFoundHandler } from './middlewares/errorHandler.js'
+import { readCommit } from './config/commit.js'
 
 const app = express()
 
@@ -37,8 +38,9 @@ app.options('*', cors(corsOptions))
 app.use(morgan('dev'))
 app.use(express.json({ limit: '100kb' }))
 
+const commit = readCommit()
 app.get('/health', (req, res) => {
-  res.status(200).json({ status: 'ok' })
+  res.status(200).json({ status: 'ok', commit })
 })
 
 app.use('/reviews', reviewsRoutes)
