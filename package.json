@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "node ./index.js",
-    "dev": "nodemon ./index.js",
+    "dev": "node --watch ./index.js",
     "test": "vitest run",
     "test:watch": "vitest"
   },
@@ -19,7 +19,6 @@
   },
   "devDependencies": {
     "@flydotio/dockerfile": "^0.4.9",
-    "nodemon": "^3.1.14",
     "supertest": "^7.2.2",
     "vitest": "^5.1.2"
   }
