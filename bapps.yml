@@ -1,0 +1,10 @@
+version: 1
+id: reviews-api
+kind: api
+stack: [node, express]
+environments:
+  testing: { url: https://reviews-api-testing.bapps.com.ar, host: vps, health: /health, workflow: deploy-testing.yml }
+  prod:    { url: https://reviews-api.bapps.com.ar, host: vps, health: /health, workflow: deploy-prod.yml }
+services: [google-places]
+checks: { security: monthly }
+critical_flows: ["reseñas de Google en mendez-prop y pau-dallochio"]

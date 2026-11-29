@@ -2,7 +2,7 @@ import dotenv from 'dotenv'
 
 dotenv.config()
 
-const DEFAULT_CORS_ORIGINS = [
+export const DEFAULT_CORS_ORIGINS = [
   'https://bapps.com.ar',
   'https://www.bapps.com.ar',
   'https://bapps-803f0.web.app',
@@ -12,7 +12,11 @@ const DEFAULT_CORS_ORIGINS = [
   'https://veritokillian.ar',
   'https://www.veritokillian.ar',
   'https://mendezprop.com.ar',
+  'https://www.mendezprop.com.ar',
   'https://azimap.bapps.com.ar',
+  // testing de los sitios que muestran reseñas (VPS, Fase 2)
+  'https://mendez-prop-testing.bapps.com.ar',
+  'https://pau-dallochio-testing.bapps.com.ar',
 ]
 
 const normalizeOrigin = (origin) => origin.replace(/\/$/, '')
