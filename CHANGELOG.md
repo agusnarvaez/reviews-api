@@ -1,0 +1,8 @@
+# Changelog
+
+## [1.1.0](https://github.com/agusnarvaez/reviews-api/compare/v1.0.0...v1.1.0) (2026-11-29)
+
+
+### Features
+
+* estándar de APIs y deploy al VPS (Fase 7 de bapps-console) ([#7](https://github.com/agusnarvaez/reviews-api/issues/7)) ([c683fc6](https://github.com/agusnarvaez/reviews-api/commit/c683fc63285c9303ab6fa08fd3dc6fc26bb2f448))
