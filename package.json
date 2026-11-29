@@ -12,6 +12,7 @@
   },
   "author": "Agustín Narvaez",
   "dependencies": {
+    "@sentry/node": "11.12.0",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "express": "^4.18.2",
