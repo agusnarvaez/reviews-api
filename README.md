@@ -32,16 +32,8 @@ Google falla, sirve el último payload bueno con `"stale": true` en vez de error
 npm test
 ```
 
-## Deploy (Fly.io)
-
-```bash
-fly secrets set GOOGLE_PLACES_SERVER_KEY=... ALLOWED_PLACE_IDS=...
-fly deploy
-```
-
 ## Deploy (desde la Fase 7 de bapps-console, 2026-11-29)
 
 - VPS: `https://reviews-api.bapps.com.ar` (prod) y `https://reviews-api-testing.bapps.com.ar` (testing), con el estándar de APIs
   (`bapps.yml`, `deploy/instalar_ci.sh`). Push a `main` → testing; prod solo desde el release PR.
 - Secretos en `/etc/bapps-apis/reviews-api-<env>.env` (root 600). Alta: `bapps-console/infra/vps/setup-api.sh`.
-- `bapps-reviews-api.fly.dev` sigue vivo hasta que mendez-prop y pau-dallochio llamen al VPS.
