@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/agusnarvaez/reviews-api/compare/v1.2.0...v1.3.0) (2026-12-18)
+
+
+### Features
+
+* **errores:** la petición que falló llega a la Bandeja de la consola ([#19](https://github.com/agusnarvaez/reviews-api/issues/19)) ([bce485c](https://github.com/agusnarvaez/reviews-api/commit/bce485c5c4cd37b2bb362e7bb5a782161b4d0923))
+
 ## [1.2.0](https://github.com/agusnarvaez/reviews-api/compare/v1.1.0...v1.2.0) (2026-11-29)
 
 
